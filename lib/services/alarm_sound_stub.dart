@@ -27,5 +27,8 @@ class _SystemAlarmSound implements AlarmSound {
   bool get blocked => false;
 
   @override
+  bool get allowed => true;
+
+  @override
   Future<void> unlock() async {}
 }

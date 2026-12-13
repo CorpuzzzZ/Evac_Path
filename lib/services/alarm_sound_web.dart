@@ -57,6 +57,9 @@ class _WebAlarmSound implements AlarmSound {
   bool get blocked => _on && _ctx != null && _ctx!.state != 'running';
 
   @override
+  bool get allowed => _ctx != null && _ctx!.state == 'running';
+
+  @override
   Future<void> unlock() async {
     await _context().resume().toDart;
   }

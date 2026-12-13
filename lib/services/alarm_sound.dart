@@ -13,6 +13,9 @@ abstract class AlarmSound {
   /// (browsers only allow sound after the user has clicked or tapped the page).
   bool get blocked;
 
+  /// The browser already lets this page play sound (always true outside the web).
+  bool get allowed;
+
   /// Call from a click or tap: lets the browser play sound.
   Future<void> unlock();
 

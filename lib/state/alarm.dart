@@ -1,15 +1,14 @@
 import 'package:flutter/foundation.dart';
 
-import '../models/evac_models.dart';
+import '../models/evac_status.dart';
 import '../services/alarm_sound.dart';
 import '../services/evac_source.dart';
 
 /// The web alarm. It sounds while the ESP32 reports a hazard, until the user
 /// presses Silence or the ESP32 no longer reports a hazard.
 ///
-/// Silence covers the hazards reported at that moment. A new kind of hazard
-/// (new fire, smoke, blockage, closed exit, quake, lobby, trapped area) sounds
-/// again. The all clear resets everything.
+/// Silence covers the sensors reporting at that moment. A sensor that starts
+/// reporting afterwards (a new hazard) sounds again. The all clear resets.
 class AlarmController extends ChangeNotifier {
   final EvacSource source;
   final AlarmSound sound;
@@ -18,47 +17,29 @@ class AlarmController extends ChangeNotifier {
   Set<String> _silenced = const {};
   bool _playing = false;
   bool _blocked = false;
-  bool _enabled = true;
 
   AlarmController(this.source, {AlarmSound? sound}) : sound = sound ?? AlarmSound.create() {
     source.addListener(_update);
     _update();
   }
 
-  /// The ESP32 reports a hazard (the last known state while the link is down).
+  /// The ESP32 reports a hazard (the last report while the link is down).
   bool get hazard => _active.isNotEmpty;
 
   /// The tone should be playing now.
-  bool get sounding => _enabled && _active.any((k) => !_silenced.contains(k));
-
-  /// Off while nobody is signed in (the map is behind the sign-in screen).
-  bool get enabled => _enabled;
-  set enabled(bool v) {
-    if (v == _enabled) return;
-    _enabled = v;
-    _update();
-  }
+  bool get sounding => _active.any((k) => !_silenced.contains(k));
 
   /// A hazard is active but the user silenced the tone.
-  bool get silenced => hazard && _active.every(_silenced.contains);
+  bool get silenced => hazard && !sounding;
 
   /// The browser is holding the tone back until the user taps the page.
   bool get soundBlocked => _blocked;
 
-  /// Things the ESP32 reports, as keys: a new key means a new hazard.
-  static Set<String> hazardKeys(EvacStatus s) {
-    if (!s.haz) return const {};
-    return {
-      'hazard',
-      if (s.quake) 'quake',
-      for (final h in s.fire) 'fire:$h',
-      for (final h in s.smoke) 'smoke:$h',
-      for (final h in s.span.keys) 'block:$h',
-      for (final e in s.closed) 'exit:$e',
-      if (s.lobbyBlocked) 'lobby',
-      if (s.trapped) 'trapped',
-    };
-  }
+  /// The browser already lets this page play sound (after a click or tap).
+  bool get soundAllowed => sound.allowed;
+
+  /// What the ESP32 reports, as keys: a new key means a new hazard.
+  static Set<String> hazardKeys(EvacStatus s) => s.haz ? {'hazard', ...s.on} : const {};
 
   void silence() {
     _silenced = {..._active};
