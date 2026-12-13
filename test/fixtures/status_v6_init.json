@@ -1,0 +1,189 @@
+{
+ "haz": false,
+ "quake": false,
+ "span": {},
+ "closed": [],
+ "smoke": [],
+ "fire": [],
+ "lobby_blocked": false,
+ "lobby": "NORTH",
+ "scene": "",
+ "leds": "............................................................................",
+ "temps": {
+  "T1": 30.1,
+  "T2": 30.0
+ },
+ "cm": {},
+ "system": {
+  "uptimeMs": 99000,
+  "monitoringComplete": false,
+  "unverifiedAreas": [
+   "west_link"
+  ],
+  "mode": "live"
+ },
+ "sensors": [
+  {
+   "id": "V1",
+   "status": "healthy",
+   "errorCode": null,
+   "lastReading": 8190,
+   "lastSeenAgeSeconds": 0,
+   "lastOkUptimeMs": 98982,
+   "consecutiveErrors": 0
+  },
+  {
+   "id": "V2",
+   "status": "healthy",
+   "errorCode": null,
+   "lastReading": 8190,
+   "lastSeenAgeSeconds": 0,
+   "lastOkUptimeMs": 98984,
+   "consecutiveErrors": 0
+  },
+  {
+   "id": "V3",
+   "status": "healthy",
+   "errorCode": null,
+   "lastReading": 8190,
+   "lastSeenAgeSeconds": 0,
+   "lastOkUptimeMs": 98986,
+   "consecutiveErrors": 0
+  },
+  {
+   "id": "V4",
+   "status": "healthy",
+   "errorCode": null,
+   "lastReading": 8190,
+   "lastSeenAgeSeconds": 0,
+   "lastOkUptimeMs": 98988,
+   "consecutiveErrors": 0
+  },
+  {
+   "id": "V5",
+   "status": "healthy",
+   "errorCode": null,
+   "lastReading": 117,
+   "lastSeenAgeSeconds": 0,
+   "lastOkUptimeMs": 98990,
+   "consecutiveErrors": 0
+  },
+  {
+   "id": "V6",
+   "status": "broken",
+   "errorCode": "init_failed",
+   "lastReading": null,
+   "lastSeenAgeSeconds": null,
+   "lastOkUptimeMs": null,
+   "consecutiveErrors": 9,
+   "message": "Did not respond at start-up - check its wires",
+   "impact": "West end link cannot be verified"
+  },
+  {
+   "id": "V7",
+   "status": "healthy",
+   "errorCode": null,
+   "lastReading": 8190,
+   "lastSeenAgeSeconds": 0,
+   "lastOkUptimeMs": 98992,
+   "consecutiveErrors": 0
+  },
+  {
+   "id": "V8",
+   "status": "healthy",
+   "errorCode": null,
+   "lastReading": 458,
+   "lastSeenAgeSeconds": 0,
+   "lastOkUptimeMs": 98994,
+   "consecutiveErrors": 0
+  },
+  {
+   "id": "V9",
+   "status": "healthy",
+   "errorCode": null,
+   "lastReading": 459,
+   "lastSeenAgeSeconds": 0,
+   "lastOkUptimeMs": 98996,
+   "consecutiveErrors": 0
+  },
+  {
+   "id": "V10",
+   "status": "healthy",
+   "errorCode": null,
+   "lastReading": 357,
+   "lastSeenAgeSeconds": 0,
+   "lastOkUptimeMs": 98998,
+   "consecutiveErrors": 0
+  },
+  {
+   "id": "V11",
+   "status": "healthy",
+   "errorCode": null,
+   "lastReading": 383,
+   "lastSeenAgeSeconds": 0,
+   "lastOkUptimeMs": 98920,
+   "consecutiveErrors": 0
+  },
+  {
+   "id": "MQ1",
+   "status": "healthy",
+   "errorCode": null,
+   "lastReading": 0.7,
+   "lastSeenAgeSeconds": 0,
+   "lastOkUptimeMs": 98660,
+   "consecutiveErrors": 0
+  },
+  {
+   "id": "MQ2",
+   "status": "healthy",
+   "errorCode": null,
+   "lastReading": 0.7,
+   "lastSeenAgeSeconds": 0,
+   "lastOkUptimeMs": 98660,
+   "consecutiveErrors": 0
+  },
+  {
+   "id": "T1",
+   "status": "healthy",
+   "errorCode": null,
+   "lastReading": 30.06,
+   "lastSeenAgeSeconds": 0,
+   "lastOkUptimeMs": 98280,
+   "consecutiveErrors": 0
+  },
+  {
+   "id": "T2",
+   "status": "healthy",
+   "errorCode": null,
+   "lastReading": 30.0,
+   "lastSeenAgeSeconds": 0,
+   "lastOkUptimeMs": 98280,
+   "consecutiveErrors": 0
+  },
+  {
+   "id": "MPU",
+   "status": "healthy",
+   "errorCode": null,
+   "lastReading": 0.01,
+   "lastSeenAgeSeconds": 0,
+   "lastOkUptimeMs": 98998,
+   "consecutiveErrors": 0
+  }
+ ],
+ "devices": [
+  {
+   "id": "TCA",
+   "type": "multiplexer",
+   "status": "healthy",
+   "errorCode": null,
+   "consecutiveErrors": 0
+  },
+  {
+   "id": "PCA",
+   "type": "multiplexer",
+   "status": "healthy",
+   "errorCode": null,
+   "consecutiveErrors": 0
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "haz": false,
+ "quake": false,
+ "span": {},
+ "closed": [],
+ "smoke": [],
+ "fire": [],
+ "lobby_blocked": false,
+ "lobby": "NORTH",
+ "scene": "",
+ "leds": "............................................................................",
+ "temps": {
+  "T1": 30.1,
+  "T2": 30.0
+ },
+ "cm": {},
+ "system": {
+  "uptimeMs": 99001,
+  "monitoringComplete": true,
+  "unverifiedAreas": [],
+  "mode": "live"
+ },
+ "sensors": [
+  {
+   "id": "V1",
+   "status": "healthy",
+   "errorCode": null,
+   "lastReading": 8190,
+   "lastSeenAgeSeconds": 0,
+   "lastOkUptimeMs": 98999,
+   "consecutiveErrors": 0
+  },
+  {
+   "id": "V2",
+   "status": "healthy",
+   "errorCode": null,
+   "lastReading": 8190,
+   "lastSeenAgeSeconds": 0,
+   "lastOkUptimeMs": 98957,
+   "consecutiveErrors": 0
+  },
+  {
+   "id": "V3",
+   "status": "healthy",
+   "errorCode": null,
+   "lastReading": 8190,
+   "lastSeenAgeSeconds": 0,
+   "lastOkUptimeMs": 98959,
+   "consecutiveErrors": 0
+  },
+  {
+   "id": "V4",
+   "status": "healthy",
+   "errorCode": null,
+   "lastReading": 8190,
+   "lastSeenAgeSeconds": 0,
+   "lastOkUptimeMs": 98961,
+   "consecutiveErrors": 0
+  },
+  {
+   "id": "V5",
+   "status": "healthy",
+   "errorCode": null,
+   "lastReading": 109,
+   "lastSeenAgeSeconds": 0,
+   "lastOkUptimeMs": 98963,
+   "consecutiveErrors": 0
+  },
+  {
+   "id": "V6",
+   "status": "healthy",
+   "errorCode": null,
+   "lastReading": 8190,
+   "lastSeenAgeSeconds": 0,
+   "lastOkUptimeMs": 98965,
+   "consecutiveErrors": 0
+  },
+  {
+   "id": "V7",
+   "status": "healthy",
+   "errorCode": null,
+   "lastReading": 8190,
+   "lastSeenAgeSeconds": 0,
+   "lastOkUptimeMs": 98967,
+   "consecutiveErrors": 0
+  },
+  {
+   "id": "V8",
+   "status": "healthy",
+   "errorCode": null,
+   "lastReading": 446,
+   "lastSeenAgeSeconds": 0,
+   "lastOkUptimeMs": 98969,
+   "consecutiveErrors": 0
+  },
+  {
+   "id": "V9",
+   "status": "healthy",
+   "errorCode": null,
+   "lastReading": 450,
+   "lastSeenAgeSeconds": 0,
+   "lastOkUptimeMs": 98971,
+   "consecutiveErrors": 0
+  },
+  {
+   "id": "V10",
+   "status": "healthy",
+   "errorCode": null,
+   "lastReading": 358,
+   "lastSeenAgeSeconds": 0,
+   "lastOkUptimeMs": 98973,
+   "consecutiveErrors": 0
+  },
+  {
+   "id": "V11",
+   "status": "healthy",
+   "errorCode": null,
+   "lastReading": 380,
+   "lastSeenAgeSeconds": 0,
+   "lastOkUptimeMs": 98975,
+   "consecutiveErrors": 0
+  },
+  {
+   "id": "MQ1",
+   "status": "healthy",
+   "errorCode": null,
+   "lastReading": 0.7,
+   "lastSeenAgeSeconds": 0,
+   "lastOkUptimeMs": 98513,
+   "consecutiveErrors": 0
+  },
+  {
+   "id": "MQ2",
+   "status": "healthy",
+   "errorCode": null,
+   "lastReading": 0.7,
+   "lastSeenAgeSeconds": 0,
+   "lastOkUptimeMs": 98513,
+   "consecutiveErrors": 0
+  },
+  {
+   "id": "T1",
+   "status": "healthy",
+   "errorCode": null,
+   "lastReading": 30.06,
+   "lastSeenAgeSeconds": 0,
+   "lastOkUptimeMs": 98997,
+   "consecutiveErrors": 0
+  },
+  {
+   "id": "T2",
+   "status": "healthy",
+   "errorCode": null,
+   "lastReading": 30.0,
+   "lastSeenAgeSeconds": 0,
+   "lastOkUptimeMs": 98997,
+   "consecutiveErrors": 0
+  },
+  {
+   "id": "MPU",
+   "status": "healthy",
+   "errorCode": null,
+   "lastReading": 0.01,
+   "lastSeenAgeSeconds": 0,
+   "lastOkUptimeMs": 98999,
+   "consecutiveErrors": 0
+  }
+ ],
+ "devices": [
+  {
+   "id": "TCA",
+   "type": "multiplexer",
+   "status": "healthy",
+   "errorCode": null,
+   "consecutiveErrors": 0
+  },
+  {
+   "id": "PCA",
+   "type": "multiplexer",
+   "status": "healthy",
+   "errorCode": null,
+   "consecutiveErrors": 0
+  }
+ ]
+}
